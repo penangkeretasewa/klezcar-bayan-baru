@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223f">
+  <title>KLEZCAR Bayan Baru | Booking Dashboard</title>
+  <style>
+    *{box-sizing:border-box}
+    html,body{margin:0;width:100%;height:100%;font-family:Arial,sans-serif;background:#f4f6fb;color:#14223f}
+    .topbar{height:54px;background:#14223f;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;gap:12px}
+    .brand{font-weight:800;letter-spacing:.3px;font-size:14px}
+    .brand small{display:block;color:#b9c9df;font-size:9px;letter-spacing:1.5px;margin-top:3px}
+    .actions{display:flex;gap:8px;align-items:center}
+    a{text-decoration:none;border-radius:7px;padding:9px 12px;font-size:12px;font-weight:700}
+    .open{background:#ec5b91;color:#14223f}
+    .reload{background:#2b4163;color:#fff}
+    .frame-wrap{height:calc(100% - 54px);width:100%;position:relative}
+    iframe{border:0;width:100%;height:100%;display:block;background:#f4f6fb}
+    .fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:24px;text-align:center;background:#f4f6fb}
+    .fallback-card{max-width:480px;background:white;border:1px solid #e4eaf1;border-radius:14px;padding:24px;box-shadow:0 4px 20px #14223f12}
+    .fallback h2{margin:0 0 10px;font-size:19px}
+    .fallback p{color:#667085;font-size:13px;line-height:1.6}
+    @media(max-width:520px){.topbar{padding:0 10px}.brand{font-size:12px}a{padding:8px 9px;font-size:11px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">KLEZCAR BAYAN BARU<small>BOOKING & OPERATIONS</small></div>
+    <div class="actions">
+      <a class="reload" href="#" onclick="location.reload();return false;">Muat semula</a>
+      <a class="open" href="https://script.google.com/macros/s/AKfycbzt3xBtJLf5HPyZe5jIouyyjpg-lPrlQgH0DCs_9E2RdqX4leubuxkjF7XQqJxmiUDL/exec" target="_blank" rel="noopener">Buka sistem ↗</a>
+    </div>
+  </header>
+  <main class="frame-wrap">
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbzt3xBtJLf5HPyZe5jIouyyjpg-lPrlQgH0DCs_9E2RdqX4leubuxkjF7XQqJxmiUDL/exec"
+      title="KLEZCAR Bayan Baru Booking Dashboard"
+      allow="clipboard-read; clipboard-write"
+      referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+    <section class="fallback" id="fallback">
+      <div class="fallback-card">
+        <h2>Sistem KLEZCAR tidak dapat dipaparkan di dalam bingkai</h2>
+        <p>Ini mungkin disebabkan sekatan keselamatan atau sesi log masuk Google. Buka sistem melalui butang di bawah. Data booking kekal di Google Sheets.</p>
+        <a class="open" href="https://script.google.com/macros/s/AKfycbzt3xBtJLf5HPyZe5jIouyyjpg-lPrlQgH0DCs_9E2RdqX4leubuxkjF7XQqJxmiUDL/exec" target="_top" rel="noopener">Buka KLEZCAR sekarang ↗</a>
+      </div>
+    </section>
+  </main>
+  <script>
+    // Iframe cross-origin cannot be inspected by this page.
+    // Keep a direct-open fallback available at all times.
+    window.addEventListener('message', function () {});
+  </script>
+</body>
+</html>
